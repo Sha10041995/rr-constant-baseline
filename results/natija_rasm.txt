@@ -1,0 +1,15 @@
+﻿1-rasm: day05, CSI ustunligi +0.20, B2 16.38, MAE 1.42 / 1.77, mediana xato 0.24
+2-rasm: CSI va taxmin egri chiziqlari 5.85 marta/daq da kesishadi (81%)
+4-rasm CSI: mediana masofasi katta bemorlar ustunligi +0.32, kichik -0.09 (chegara 1.74)
+4-rasm CIR: mediana masofasi katta bemorlar ustunligi +0.32, kichik -0.24 (chegara 2.16)
+4-rasm RSS: mediana masofasi katta bemorlar ustunligi +0.26, kichik -0.19 (chegara 1.74)
+5-rasm: umumiy E_ind 4.64, e_lock 0.37, zarur ulush 33%
+
+<1 marta/daq ulushi (barcha oynalar birga):
+  CSI     <1: 58% (B2 21%); B2 mediana xatosi 2.52, <2 41%, 95% 7.74; siljish -1.66
+  CIR     <1: 54% (B2 20%); B2 mediana xatosi 2.58, <2 40%, 95% 7.74; siljish -1.89
+  RSS     <1: 57% (B2 21%); B2 mediana xatosi 2.58, <2 41%, 95% 7.74; siljish -2.20
+  CSI_v2  <1: 63% (B2 21%); B2 mediana xatosi 2.52, <2 41%, 95% 7.74; siljish -1.48
+yosh mediana 63.0 (33-89), BMI 32.7 (25.0-54.1); soat 138
+RSS qamrovi bemor bo'yicha: 59% 69% 61% 84% 46% 88% 84% 39% 86% 97% 70% 61% 93% 64% 73% 94% 55%
+yaroqli etalon oynalari: 99.8%

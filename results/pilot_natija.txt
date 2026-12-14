@@ -1,0 +1,72 @@
+﻿
+== day00: poly 9.25 soat, chiroq o'chiq 8.99 soat
+   etalon: 6465 oyna, yaroqli 100%, PSD va IBI mos 96%
+   haqiqiy tezlik 5/25/50/75/95%: [15.2 17.4 18.4 19.2 20.5], SD 1.93
+   CSI tanlash bilan: yaroqli oyna 100% (47 s)
+   CSI tanlashsiz: yaroqli oyna 100% (85 s)
+   CIR tanlash bilan: yaroqli oyna 100% (123 s)
+   CIR tanlashsiz: yaroqli oyna 100% (132 s)
+   RSS tanlash bilan: yaroqli oyna 94% (135 s)
+   RSS tanlashsiz: yaroqli oyna 94% (137 s)
+
+== day01: poly 9.69 soat, chiroq o'chiq 9.49 soat
+   etalon: 6829 oyna, yaroqli 100%, PSD va IBI mos 86%
+   haqiqiy tezlik 5/25/50/75/95%: [ 7.1 11.3 14.3 16.3 18.6], SD 3.45
+   CSI tanlash bilan: yaroqli oyna 100% (45 s)
+   CSI tanlashsiz: yaroqli oyna 100% (84 s)
+   CIR tanlash bilan: yaroqli oyna 100% (124 s)
+   CIR tanlashsiz: yaroqli oyna 100% (133 s)
+   RSS tanlash bilan: yaroqli oyna 84% (136 s)
+   RSS tanlashsiz: yaroqli oyna 84% (138 s)
+
+===== Natija (etalon: RIP PSD) =====
+
+-- day00, barcha yaroqli oynalar
+   CSI tanlash bilan          n= 6465  MAE  1.95  mediana  0.12  95%  9.96  <1:   70%  <2:   73%
+   CSI tanlashsiz             n= 6465  MAE  2.98  mediana  0.60  95% 10.44  <1:   54%  <2:   58%
+   CIR tanlash bilan          n= 6465  MAE  2.05  mediana  0.24  95%  9.36  <1:   66%  <2:   70%
+   CIR tanlashsiz             n= 6465  MAE  4.75  mediana  4.44  95% 10.56  <1:   18%  <2:   27%
+   RSS tanlash bilan          n= 6088  MAE  2.68  mediana  0.24  95% 11.16  <1:   66%  <2:   68%
+   RSS tanlashsiz             n= 6088  MAE  3.25  mediana  0.24  95% 11.52  <1:   60%  <2:   62%
+   B1 doimiy 15               n= 6465  MAE  3.38  mediana  3.48  95%  5.76  <1:    7%  <2:   16%
+   B2 boshqa bemor medianasi  n= 6465  MAE  4.06  mediana  4.20  95%  6.36  <1:    3%  <2:    9%
+   B3 o'z medianasi (chegara) n= 6465  MAE  1.27  mediana  0.84  95%  3.48  <1:   57%  <2:   81%
+   -- ikki etalon mos oynalar
+   CSI tanlash bilan          n= 6185  MAE  1.89  mediana  0.12  95%  9.96  <1:   72%  <2:   74%
+   CSI tanlashsiz             n= 6185  MAE  2.96  mediana  0.48  95% 10.44  <1:   55%  <2:   59%
+   CIR tanlash bilan          n= 6185  MAE  2.01  mediana  0.24  95%  9.36  <1:   68%  <2:   71%
+   CIR tanlashsiz             n= 6185  MAE  4.79  mediana  4.44  95% 10.56  <1:   18%  <2:   27%
+   RSS tanlash bilan          n= 5827  MAE  2.63  mediana  0.24  95% 11.16  <1:   67%  <2:   69%
+   RSS tanlashsiz             n= 5827  MAE  3.22  mediana  0.24  95% 11.60  <1:   61%  <2:   63%
+   B1 doimiy 15               n= 6185  MAE  3.37  mediana  3.48  95%  5.64  <1:    7%  <2:   15%
+   B2 boshqa bemor medianasi  n= 6185  MAE  4.08  mediana  4.20  95%  6.24  <1:    2%  <2:    8%
+   B3 o'z medianasi (chegara) n= 6185  MAE  1.10  mediana  0.84  95%  3.00  <1:   58%  <2:   84%
+   -- nazorat (signalda shu oyna haqida ma'lumot yo'q)
+   CSI 30 daq surilgan        n= 6465  MAE  3.12  mediana  1.92  95% 10.20  <1:   28%  <2:   50%
+   CSI day01 bemoridan        n= 6465  MAE  5.25  mediana  4.68  95% 11.04  <1:   11%  <2:   21%
+   CSI va etalon korrelyatsiyasi: 0.32
+
+-- day01, barcha yaroqli oynalar
+   CSI tanlash bilan          n= 6807  MAE  2.30  mediana  1.20  95%  7.68  <1:   48%  <2:   57%
+   CSI tanlashsiz             n= 6807  MAE  2.91  mediana  2.16  95%  8.64  <1:   38%  <2:   49%
+   CIR tanlash bilan          n= 6807  MAE  2.48  mediana  1.20  95%  8.28  <1:   48%  <2:   56%
+   CIR tanlashsiz             n= 6807  MAE  3.55  mediana  3.12  95%  8.84  <1:   22%  <2:   35%
+   RSS tanlash bilan          n= 5703  MAE  2.45  mediana  1.08  95%  8.28  <1:   49%  <2:   58%
+   RSS tanlashsiz             n= 5703  MAE  3.27  mediana  2.04  95%  9.96  <1:   43%  <2:   50%
+   B1 doimiy 15               n= 6807  MAE  2.85  mediana  2.16  95%  7.92  <1:   25%  <2:   47%
+   B2 boshqa bemor medianasi  n= 6807  MAE  4.75  mediana  4.08  95% 11.28  <1:   11%  <2:   24%
+   B3 o'z medianasi (chegara) n= 6807  MAE  2.79  mediana  2.40  95%  7.20  <1:   24%  <2:   42%
+   -- ikki etalon mos oynalar
+   CSI tanlash bilan          n= 5839  MAE  2.17  mediana  0.96  95%  7.56  <1:   51%  <2:   60%
+   CSI tanlashsiz             n= 5839  MAE  2.77  mediana  1.92  95%  8.28  <1:   41%  <2:   51%
+   CIR tanlash bilan          n= 5839  MAE  2.30  mediana  0.96  95%  8.04  <1:   51%  <2:   59%
+   CIR tanlashsiz             n= 5839  MAE  3.46  mediana  3.00  95%  8.52  <1:   22%  <2:   35%
+   RSS tanlash bilan          n= 4863  MAE  2.32  mediana  0.84  95%  8.16  <1:   53%  <2:   61%
+   RSS tanlashsiz             n= 4863  MAE  3.19  mediana  1.68  95%  9.84  <1:   46%  <2:   52%
+   B1 doimiy 15               n= 5839  MAE  2.48  mediana  1.92  95%  6.72  <1:   27%  <2:   51%
+   B2 boshqa bemor medianasi  n= 5839  MAE  4.21  mediana  3.72  95% 10.08  <1:   13%  <2:   27%
+   B3 o'z medianasi (chegara) n= 5839  MAE  2.49  mediana  2.28  95%  6.12  <1:   26%  <2:   45%
+   -- nazorat (signalda shu oyna haqida ma'lumot yo'q)
+   CSI 30 daq surilgan        n= 6807  MAE  3.53  mediana  2.88  95%  8.64  <1:   20%  <2:   37%
+   CSI day00 bemoridan        n= 6443  MAE  4.70  mediana  4.08  95% 11.04  <1:   12%  <2:   22%
+   CSI va etalon korrelyatsiyasi: 0.55

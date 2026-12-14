@@ -1,0 +1,47 @@
+﻿== E1. Uyqu bosqichi va nafas hodisalari (bemor bo'yicha MAE o'rtachasi; qavsda shu bemorlarda B2)
+oynalar ulushi: {'W': '15%', 'N1': '4%', 'N2': '30%', 'N3': '4%', 'R': '10%', '?': '37%'} hodisali 16%
+guruh         etalon mosligi                         CSI                      CSI_v2                         CIR                         RSS
+W                        69%     3.18 (4.47) +0.29 n=17      3.36 (4.46) +0.25 n=17      3.32 (4.43) +0.25 n=16      3.59 (4.53) +0.21 n=16 
+N1                       86%     2.13 (3.29) +0.35 n=14      2.30 (3.29) +0.30 n=14      2.49 (3.35) +0.26 n=13      2.48 (3.23) +0.23 n=13 
+N2                       90%     2.36 (3.08) +0.24 n=17      1.96 (3.08) +0.36 n=17      2.52 (3.15) +0.20 n=16      2.35 (3.08) +0.24 n=17 
+N3                       91%     2.57 (2.75) +0.07 n=11      2.03 (2.75) +0.26 n=11      2.74 (2.75) +0.00 n=11      2.92 (2.94) +0.01 n=10 
+R                        87%     2.65 (2.78) +0.05 n=17      2.81 (2.78) -0.01 n=17      2.99 (2.82) -0.06 n=16      3.00 (2.80) -0.07 n=17 
+hodisali                 82%     2.75 (3.26) +0.16 n=17      2.89 (3.26) +0.11 n=17      2.90 (3.28) +0.12 n=16      2.72 (3.27) +0.17 n=17 
+hodisasiz                86%     2.60 (3.20) +0.19 n=17      2.26 (3.20) +0.29 n=17      2.85 (3.23) +0.12 n=16      2.86 (3.19) +0.10 n=17 
+
+== E2. Tutish ulushi modeli
+usul      E_ind  e_lock     p    p*  <2 kutilgan  <2 haqiqiy
+CSI        4.62    0.34   46%   33%          61%         63%
+CSI_v2     4.49    0.43   53%   31%          66%         69%
+CIR        4.58    0.38   41%   32%          57%         59%
+RSS        4.88    0.32   44%   37%          58%         62%
+
+== E3. Ishonch bilan almashtirish (chegara boshqa bemorlarda tanlangan)
+usul       MAE  radio ulushi  ustunlik B2 ga            ustunlik radioning oziga    ustunlik B3 ga            B2/radio/B3 dan yaxshi bemor
+CSI a     2.56           59%  +0.20 [+0.09; +0.32]        +0.03 [-0.09; +0.11]        -0.24 [-0.49; -0.01]        12/11/7 (17)
+CSI b     2.54           47%  +0.21 [+0.03; +0.41]        +0.04 [-0.12; +0.19]        -0.23 [-0.57; +0.07]        12/12/9 (17)
+CSI_v2 a  2.20           72%  +0.31 [+0.21; +0.42]        +0.06 [-0.05; +0.13]        -0.07 [-0.26; +0.11]        15/11/9 (17)
+CSI_v2 b  2.19           35%  +0.32 [+0.09; +0.49]        +0.07 [-0.12; +0.25]        -0.06 [-0.25; +0.13]        16/10/12 (17)
+CIR a     2.59           49%  +0.20 [+0.08; +0.33]        +0.09 [-0.02; +0.18]        -0.26 [-0.54; -0.01]        12/10/5 (16)
+CIR b     2.30           20%  +0.29 [+0.12; +0.45]        +0.20 [+0.06; +0.32]        -0.11 [-0.34; +0.07]        14/12/7 (16)
+RSS a     2.51           61%  +0.22 [+0.09; +0.34]        +0.12 [+0.03; +0.20]        -0.22 [-0.45; -0.02]        14/13/7 (17)
+RSS b     2.63           36%  +0.18 [-0.08; +0.41]        +0.08 [-0.09; +0.26]        -0.29 [-0.58; +0.01]        14/12/7 (17)
+
+== Bemorlar va hodisalar soni (lights off-on)
+  day02: oyna 6267, mediana 13.2, etalon mos 94%, hodisa 118, B2 3.58  CSI 1.78  CSI_v2 1.05  CIR 1.08  RSS 2.17
+  day03: oyna 5762, mediana 13.6, etalon mos 97%, hodisa 69, B2 3.00  CSI 0.88  CSI_v2 0.56  CIR 0.84  RSS 0.55
+  day04: oyna 6337, mediana 13.1, etalon mos 89%, hodisa 26, B2 3.77  CSI 1.83  CSI_v2 2.11  CIR 1.12  RSS 3.73
+  day05: oyna 5704, mediana 16.3, etalon mos 93%, hodisa 156, B2 1.77  CSI 1.42  CSI_v2 1.55  CIR 1.83  RSS 1.33
+  day06: oyna 6697, mediana 15.8, etalon mos 94%, hodisa 229, B2 1.60  CSI 1.57  CSI_v2 1.21  CIR 1.81  RSS 1.76
+  day07: oyna 6060, mediana 18.0, etalon mos 91%, hodisa 22, B2 2.60  CSI 1.51  CSI_v2 1.39  CIR 3.09  RSS 1.39
+  day08: oyna 5453, mediana 22.2, etalon mos 74%, hodisa 133, B2 6.05  CSI 6.83  CSI_v2 5.91  CIR 7.48  RSS 4.65
+  day09: oyna 4995, mediana 22.4, etalon mos 84%, hodisa 57, B2 5.85  CSI 4.91  CSI_v2 4.34  CIR 4.30  RSS 5.29
+  day10: oyna 6035, mediana 14.8, etalon mos 82%, hodisa 66, B2 2.68  CSI 1.68  CSI_v2 2.13  RSS 2.33
+  day11: oyna 5710, mediana 17.6, etalon mos 94%, hodisa 83, B2 1.91  CSI 1.53  CSI_v2 1.27  CIR 2.54  RSS 3.57
+  day12: oyna 5444, mediana 18.8, etalon mos 94%, hodisa 33, B2 2.80  CSI 2.58  CSI_v2 2.07  CIR 3.62  RSS 5.07
+  day14: oyna 5313, mediana 13.3, etalon mos 88%, hodisa 73, B2 3.28  CSI 1.71  CSI_v2 1.78  CIR 2.64  RSS 1.92
+  day15: oyna 5925, mediana 17.4, etalon mos 39%, hodisa 506, B2 4.85  CSI 5.80  CSI_v2 6.36  CIR 5.08  RSS 5.92
+  day16: oyna 5299, mediana 16.6, etalon mos 94%, hodisa 93, B2 1.51  CSI 2.48  CSI_v2 1.45  CIR 2.55  RSS 1.89
+  day17: oyna 6505, mediana 11.5, etalon mos 77%, hodisa 227, B2 5.20  CSI 2.49  CSI_v2 1.98  CIR 1.78  RSS 1.75
+  day18: oyna 6387, mediana 17.5, etalon mos 85%, hodisa 34, B2 2.67  CSI 3.38  CSI_v2 3.23  CIR 3.74  RSS 3.85
+  day19: oyna 5719, mediana 16.2, etalon mos 95%, hodisa 62, B2 1.56  CSI 2.37  CSI_v2 1.55  CIR 2.18  RSS 1.49
